@@ -1,31 +1,71 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Building useful systems — Software Engineering, AI and Automation" width="100%" />
+<img src="./assets/header.svg" alt="Teclab — Building useful systems. Software engineering, AI and automation." width="100%" />
 
+<br />
 <br />
 
 **Turning ideas into software, intelligent workflows and practical solutions.**
 
-[![Teclab](https://img.shields.io/badge/Teclab-Visit%20website-101725?style=flat-square&logo=googlechrome&logoColor=white)](https://teclab.pt)
-![Focus](https://img.shields.io/badge/Focus-AI%20%26%20Automation-142F40?style=flat-square)
-![Location](https://img.shields.io/badge/Based%20in-Portugal-142F40?style=flat-square)
+<br />
+
+[![Website](https://img.shields.io/badge/teclab.pt-101725?style=for-the-badge&logo=googlechrome&logoColor=5CE1E6)](https://teclab.pt)
+&nbsp;
+![Focus](https://img.shields.io/badge/Focus-AI%20%26%20Automation-101725?style=for-the-badge&labelColor=142F40&color=101725)
+&nbsp;
+![Location](https://img.shields.io/badge/Portugal-101725?style=for-the-badge&logo=googlemaps&logoColor=607CFF)
 
 </div>
 
-### What I work on
+<br />
+
+## About
+
+We design and build software that solves real problems — from intelligent agents to end-to-end automations and modern web products. Our approach is simple: understand the process, remove friction, ship something dependable.
+
+<br />
+
+## What we do
 
 <table>
 <tr>
-<td width="33%" align="center"><strong>◈ AI Solutions</strong><br/><sub>Agents · LLMs · Integrations</sub></td>
-<td width="33%" align="center"><strong>⌘ Automation</strong><br/><sub>Workflows · APIs · Processes</sub></td>
-<td width="33%" align="center"><strong>◇ Web Development</strong><br/><sub>Interfaces · Products · Systems</sub></td>
+<td width="33%" valign="top">
+
+### AI Solutions
+Agents, LLM-powered features and integrations that fit into existing tools and workflows.
+
+</td>
+<td width="33%" valign="top">
+
+### Automation
+Workflows, APIs and process automation that save time and reduce manual work.
+
+</td>
+<td width="33%" valign="top">
+
+### Web Development
+Fast, accessible interfaces and full-stack products built to last.
+
+</td>
 </tr>
 </table>
 
-### Toolkit
+<br />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,python,postgres,supabase,git,github&theme=dark" alt="TypeScript, React, Next.js, Python, PostgreSQL, Supabase, Git and GitHub" />
-</p>
+## Tech stack
 
-<sub>Currently contributing to projects at <a href="https://teclab.pt"><strong>Teclab</strong></a> · AI, automation & digital transformation.</sub>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,python,postgres,supabase,git,github&theme=dark&perline=8" alt="TypeScript, React, Next.js, Python, PostgreSQL, Supabase, Git and GitHub" />
+
+</div>
+
+<br />
+
+## Get in touch
+
+<div align="center">
+
+[**teclab.pt**](https://teclab.pt) &nbsp;·&nbsp; AI, automation & digital transformation
+
+</div>
