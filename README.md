@@ -9,11 +9,11 @@
 
 <br />
 
-[![Website](https://img.shields.io/badge/teclab.pt-101725?style=for-the-badge&logo=googlechrome&logoColor=5CE1E6)](https://teclab.pt)
+[![Teclab website — teclab.pt](https://img.shields.io/badge/teclab.pt-101725?style=for-the-badge&logo=googlechrome&logoColor=5CE1E6)](https://teclab.pt)
 &nbsp;
-![Focus](https://img.shields.io/badge/Focus-AI%20%26%20Automation-101725?style=for-the-badge&labelColor=142F40&color=101725)
+![Focus — AI & Automation](https://img.shields.io/badge/Focus-AI%20%26%20Automation-101725?style=for-the-badge&labelColor=142F40&color=101725)
 &nbsp;
-![Location](https://img.shields.io/badge/Portugal-101725?style=for-the-badge&logo=googlemaps&logoColor=607CFF)
+![Location — Portugal](https://img.shields.io/badge/Portugal-101725?style=for-the-badge&logo=googlemaps&logoColor=607CFF)
 
 </div>
 
