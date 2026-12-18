@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Teclab — Building useful systems. Software engineering, AI and automation." width="100%" />
+<img src="./assets/header.svg" alt="Teclab — Building useful systems. Software engineering, AI and automation. Design · Build · Automate." width="100%" />
 
 <br />
 <br />
