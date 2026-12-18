@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title" aria-describedby="desc" lang="en">
 <title id="title">Building useful systems — Teclab</title><desc id="desc">Software engineering, AI and automation. A diagram connects code to three nodes labelled AI, API and FLOW. Design · Build · Automate.</desc>
 <defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#101725"/><stop offset="1" stop-color="#080c13"/></linearGradient><linearGradient id="line" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5CE1E6"/><stop offset="1" stop-color="#607CFF"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#8FA6CA" stroke-opacity=".075"/></pattern></defs>
 <rect width="1200" height="340" rx="22" fill="url(#bg)"/><rect width="1200" height="340" rx="22" fill="url(#grid)"/>
