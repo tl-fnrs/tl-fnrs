@@ -56,7 +56,10 @@ Fast, accessible interfaces and full-stack products built to last.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,python,postgres,supabase,git,github&theme=dark&perline=8" alt="TypeScript, React, Next.js, Python, PostgreSQL, Supabase, Git and GitHub" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cnextjs%2Cpython%2Cpostgres%2Csupabase%2Cgit%2Cgithub&theme=light&perline=8" />
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,python,postgres,supabase,git,github&theme=dark&perline=8" alt="TypeScript, React, Next.js, Python, PostgreSQL, Supabase, Git and GitHub" />
+</picture>
 
 </div>
 
